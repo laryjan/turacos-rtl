@@ -1,0 +1,1112 @@
+.navbar-brand {
+    margin-right: 0;
+}
+.header-area .header-info {
+    text-align: left;
+}
+.header-area .header-info li {
+    padding-right: 15px;
+    padding-left: 6px;
+}
+.header-area .header-info li::before {
+    right: 0;
+    left: auto;
+}
+.header-area .header-info li:first-child {
+    padding-right: 0;
+    padding-left: 6px;
+}
+.header-area .header-info li:last-child {
+    padding-left: 0;
+}
+.navbar-expand-lg .navbar-collapse {
+    float: left;
+}
+.navbar-light .navbar-nav .nav-item .dropdown-menu {
+    text-align: right;
+    right: 0;
+    left: auto;
+}
+.navbar-right-side {
+    text-align: left;
+    padding: 5px 0 0;
+}
+.modal-taggle-button span::before, .modal-taggle-button span::after {
+    left: 0;
+    right: auto;
+}
+.modal-taggle-button span::before, .modal-taggle-button span::after {
+    left: 0;
+    right: auto;
+}
+.hero-image {
+    left: 0;
+    right: auto;
+}
+.sidebarModal.modal.right .modal-body .modal-contact-info li {
+    padding-right: 45px;
+    padding-left: 0;
+}
+.sidebarModal.modal.right .modal-body .modal-contact-info li i {
+    right: 0;
+    left: auto;
+}
+.sidebarModal .modal-header .close {
+    left: 15px;
+    right: auto;
+}
+.hero-content .btn {
+    margin-left: 25px;
+    margin-right: 0;
+}
+.about-text {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.about-image .col-lg-6:nth-child(2) .image img {
+    border-radius: 25px 0 0 0;
+}
+.about-image .col-lg-6:first-child .image img {
+    border-radius: 0 25px 0 0;
+}
+.about-image .col-lg-6:last-child .image img {
+    border-radius: 0 0 0 25px;
+}
+.about-image .col-lg-6:nth-child(3) .image img {
+    border-radius: 0 0 25px 0;
+}
+.rocket {
+    left: -20px;
+    right: auto;
+}
+.vector {
+    left: 0;
+    right: auto;
+    z-index: -1;
+}
+.section-title .read-more-btn {
+    left: 0;
+    right: auto;
+}
+.analysis-text ul {
+    margin: 20px 0 0 5px;
+}
+.analysis-text ul li {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.analysis-text ul li::before {
+    right: 0;
+    left: auto;
+}
+.single-feedback .client-info {
+    padding-right: 118px;
+    padding-left: 0;
+}
+.single-feedback .client-info .img {
+    right: 0;
+    left: auto;
+}
+.fun-fact {
+    padding-right: 65px;
+    padding-left: 0;
+}
+.fun-fact i {
+    right: 0;
+    left: auto;
+}
+.tab-slider-tabs {
+    direction: ltr;
+}
+.single-blog-item .link-btn {
+    left: 0;
+    right: auto;
+    border-radius: 0 50% 0 0;
+}
+.newsletter form .btn {
+    left: 7px;
+    right: auto;
+}
+.text-end {
+    text-align: left !important;
+}
+.copyright-area ul li {
+    padding-left: 20px;
+    padding-right: 0;
+}
+.copyright-area ul li::before {
+    right: -13px;
+    left: auto;
+}
+.go-top {
+    left: 0;
+    right: auto;
+    border-radius: 0 10px 10px 0;
+}
+.circle-pattern-2 {
+    right: -10px;
+    left: auto;
+}
+.circle-pattern-1 {
+    left: 0;
+    right: auto;
+}
+.features-text ul li {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.features-text ul li::before {
+    right: 0;
+    left: auto;
+}
+.single-work-process::before {
+    left: -120px;
+    right: auto;
+}
+.features-box {
+    padding-right: 75px;
+    padding-left: 0;
+}
+.features-box i {
+    right: 0;
+    left: auto;
+}
+.repair-content-slides.owl-theme .owl-dots {
+    text-align: right;
+}
+.repair-about-image img:last-child {
+    left: 0;
+    right: auto;
+}
+.repair-about-content .single-about-box {
+    padding: 15px 60px 15px 15px;
+}
+.repair-about-content .single-about-box i {
+    right: 15px;
+    left: auto;
+}
+.repair-services-inner .single-inner-services {
+    padding-right: 50px;
+    padding-left: 0;
+}
+.repair-services-inner .single-inner-services i {
+    right: 0;
+    left: auto;
+}
+.single-repair-feedback .client-info {
+    padding-right: 90px;
+    padding-left: 0;
+}
+.single-repair-feedback .client-info img {
+    right: 0;
+    left: auto;
+}
+.single-repair-feedback ul {
+    padding-right: 0;
+}
+.single-repair-blog-post .blog-content ul {
+    padding-right: 0;
+}
+.single-repair-blog-post .blog-content ul li:last-child {
+    float: left;
+}
+.single-repair-blog-post .blog-content ul li {
+    margin-left: 18px;
+    margin-right: 0;
+}
+.single-repair-blog-post .blog-content ul li::before {
+    right: -13px;
+    left: auto;
+}
+.marketing-agency-banner-content {
+    margin-right: auto;
+    margin-left: 0;
+}
+.shape1 {
+    right: 49.2%;
+    left: auto;
+}
+.shape2 {
+    right: 80%;
+    left: auto;
+}
+.shape3 {
+    left: 3%;
+    right: auto;
+}
+.shape4 {
+    right: 49.2%;
+    left: auto;
+}
+.shape5 {
+    right: 70%;
+    left: auto;
+}
+.shape6 {
+    left: 6%;
+    right: auto;
+}
+.creative-content {
+    margin-right: auto;
+    margin-left: 0;
+}
+.growth-content .content .list li span {
+    margin-left: 30px;
+    margin-right: 0;
+}
+.timeline > li.timeline-inverted > .timeline-badge {
+    left: -38px;
+    right: auto;
+}
+.woocommerce-topbar .woocommerce-topbar-ordering .form-select {
+    direction: ltr;
+}
+.products-details form .add-to-wishlist-btn {
+    margin-right: 5px;
+    margin-left: 0;
+}
+.products-details form .quantity {
+    padding-left: 10px;
+    padding-right: 0;
+}
+.products-details form .quantity span {
+    padding-left: 10px;
+    padding-right: 0;
+}
+.products-details-tabs .content .additional-information {
+    text-align: right;
+}
+.products-details-tabs .content .products-reviews {
+    text-align: right;
+}
+.cart-table table tbody tr td.product-subtotal .remove {
+    float: left;
+}
+.cart-totals ul li span {
+    float: left;
+}
+.order-details .order-table table {
+    text-align: right;
+}
+.order-details .payment-method p [type="radio"]:checked + label, .order-details .payment-method p [type="radio"]:not(:checked) + label {
+    padding-right: 27px;
+    padding-left: 0;
+}
+.order-details .payment-method p [type="radio"]:checked + label::before, .order-details .payment-method p [type="radio"]:not(:checked) + label::before {
+    right: 0;
+    left: auto;
+}
+.order-details .payment-method p [type="radio"]:checked + label::after, .order-details .payment-method p [type="radio"]:not(:checked) + label::after {
+    right: 3px;
+    left: auto;
+}
+.form-check {
+    padding-right: 1.5em;
+    padding-left: 0;
+}
+.form-check .form-check-input {
+    float: right;
+    margin-right: -1.5em;
+    margin-left: 0;
+}
+.billing-details .form-group .form-select {
+    direction: ltr;
+}
+.side-bar .search-box button {
+    left: 0;
+    right: auto;
+}
+.side-bar .widget-box .title::before {
+    left: 0;
+    right: auto;
+}
+.side-bar .categories-box ul li a:hover {
+    padding-right: 18px;
+    padding-left: 0;
+}
+.side-bar .categories-box ul li a i {
+    right: 0;
+    left: auto;
+}
+.side-bar .recent-post-box ul li .recent-post-thumb {
+    right: 0;
+    left: auto;
+}
+.side-bar .recent-post-box ul li {
+    padding-right: 110px;
+    padding-left: 0;
+}
+.error .btn {
+    left: 0;
+    right: auto;
+}
+.contact-box {
+    padding: 25px 95px 25px 25px;
+}
+.contact-box .icon {
+    right: 25px;
+    left: auto;
+}
+.list-unstyled {
+    padding-right: 0;
+}
+.project-info ul li {
+    padding-right: 50px;
+    padding-left: 0;
+}
+.project-info ul li i {
+    right: 0;
+    left: auto;
+}
+.project-details ul.features li {
+    padding-right: 24px;
+    padding-left: 0;
+}
+.project-details ul.features li::before {
+    right: 0;
+    left: auto;
+}
+.blog-details-meta ul .title {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.blog-details-meta .share {
+    float: left;
+}
+.blog-details-comments .single-comments {
+    padding-right: 130px;
+    padding-left: 0;
+}
+.blog-details-comments .single-comments .thumb {
+    right: 0;
+    left: auto;
+}
+.single-comments.left-mr {
+    margin-right: 80px;
+    margin-left: 0;
+}
+.navbar-nav {
+    padding-right: 0;
+}
+.dropdown-toggle::after {
+    margin-right: .255em;
+    margin-left: 0;
+}
+
+/* Start "Digital Solutions", "Cryptocurrency", "Social Media Marketing" & "Cyber Security" "RTL CSS" */
+
+.navbar-area-with-white-color .others-options {
+    margin-right: 10px;
+    margin-left: 0;
+}
+.navbar-area-with-white-color .others-options .option-item {
+    margin-left: 30px;
+    margin-right: 0;
+}
+.navbar-area-with-white-color .others-options .option-item:last-child {
+    margin-left: 0;
+}
+.navbar-area-with-white-color .others-options .option-item .icon-btn span {
+    left: -5px;
+    right: auto;
+}
+.digital-solutions-banner-content h1 b::before {
+    left: -10px;
+    right: auto;
+}
+.ds-banner-shape-1 {
+    right: 30%;
+    left: auto;
+    transform: translateX(-30%);
+}
+.ds-banner-shape-2 {
+    right: 2%;
+    left: auto;
+    transform: translateX(-2%);
+}
+.ds-banner-shape-3 {
+    right: 45%;
+    left: auto;
+    transform: translateX(-45%);
+}
+.ds-about-content {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.ds-about-content .list li {
+    padding-right: 32px;
+    padding-left: 0;
+}
+.ds-about-content .list li img {
+    right: 0;
+    left: auto;
+}
+.features-wrap-image {
+    padding-right: 25px;
+    padding-left: 0;
+}
+.features-wrap-content .features-inner-card .content {
+    padding-right: 115px;
+    padding-left: 0;
+}
+.features-wrap-content .features-inner-card .content .icon {
+    right: 0;
+    left: auto;
+}
+.features-wrap-content .list li {
+    margin-left: 15px;
+    margin-right: 0;
+    padding-right: 32px;
+    padding-left: 0;
+}
+.features-wrap-content .list li img {
+    right: 0;
+    left: auto;
+}
+.features-wrap-content .list li:last-child {
+    margin-left: 0;
+}
+.reviews-single-card .client-info .title {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.reviews-single-card .quote-icon {
+    left: 50px;
+    right: auto;
+}
+.overview-wrap-inner-content .overview-card .content {
+    padding-left: 200px;
+    padding-right: 0;
+}
+.overview-wrap-inner-content .overview-card .content .icon {
+    left: 0;
+    right: auto;
+}
+.blog-wrap-card .post-meta li {
+    margin-left: 20px;
+    margin-right: 0;
+    padding-right: 22px;
+    padding-left: 0;
+}
+.blog-wrap-card .post-meta li img {
+    right: 0;
+    left: auto;
+}
+.blog-wrap-card .post-meta li:last-child {
+    margin-left: 0;
+}
+.blog-wrap-card .info .title {
+    margin-right: 12px;
+    margin-left: 0;
+}
+.subscribe-wrap-inner-box .subscribe-content .newsletter-form button {
+    left: 5px;
+    right: auto;
+}
+.subscribe-wrap-inner-box .subscribe-content .newsletter-form .input-newsletter {
+    padding-right: 25px;
+    padding-left: 0;
+}
+.ps-5 {
+    padding-right: 3rem !important;
+    padding-left: 0 !important;
+}
+.footer-wrap-area .single-footer-widget .social-links li {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.footer-wrap-area .single-footer-widget .social-links li:last-child {
+    margin-left: 0;
+}
+.social-media-marketing-banner-form {
+    margin: 0 auto 0 0;
+}
+.social-media-marketing-banner-content .free-analysis-form button {
+    left: 4px;
+    right: auto;
+}
+.social-media-banner-shape-1 {
+    right: 15%;
+    left: auto;
+    transform: translateX(-15%);
+}
+.social-media-banner-shape-2 {
+    left: 35%;
+    right: auto;
+    transform: translateX(-35%);
+}
+.social-media-banner-shape-3 {
+    right: 35%;
+    left: auto;
+    transform: translateX(-35%);
+}
+.social-media-banner-shape-4 {
+    left: 35%;
+    right: auto;
+    transform: translateX(-35%);
+}
+.social-media-marketing-banner-content h1 b::before {
+    left: -10px;
+    right: auto;
+}
+.form-select {
+    background-position: left .75rem center;
+}
+.agency-wrap-content {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.agency-wrap-content .list li {
+    padding: 15px 48px 15px 15px;
+}
+.agency-wrap-content .list li img {
+    right: 15px;
+    left: auto;
+}
+.agency-wrap-content .list li.left {
+    right: 25px;
+    left: auto;
+}
+.agency-wrap-content h3 b::before {
+    left: -10px;
+    right: auto;
+}
+.creative-solutions-content {
+    padding-left: 85px;
+    padding-right: 0;
+}
+.creative-solutions-content h3 b::before {
+    left: -10px;
+    right: auto;
+}
+.creative-solutions-content .creative-list-tabs .nav .nav-item {
+    margin-left: 10px;
+    margin-right: 0;
+}
+.creative-solutions-content .creative-list-tabs .nav .nav-item:last-child {
+    margin-left: 0;
+}
+.creative-solutions-content .creative-list-tabs .tab-content .tab-pane .creative-inner-card .content {
+    padding-right: 115px;
+    padding-left: 0;
+}
+.creative-solutions-content .creative-list-tabs .tab-content .tab-pane .creative-inner-card .content .icon {
+    right: 0;
+    left: auto;
+}
+.creative-solutions-content .creative-list-tabs .tab-content .tab-pane .list li {
+    padding-right: 32px;
+    padding-left: 0;
+}
+.creative-solutions-content .creative-list-tabs .tab-content .tab-pane .list li img {
+    right: 0;
+    left: auto;
+}
+.strategies-content-card {
+    margin-right: 30px;
+    margin-left: 0;
+}
+.strategies-content-card .content {
+    padding-right: 105px;
+    padding-left: 0;
+}
+.strategies-content-card .content .icon {
+    right: 0;
+    left: auto;
+}
+.navbar-area-with-black-color .others-options {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.navbar-area-with-black-color .others-options .option-item {
+    margin-left: 25px;
+    margin-right: 0;
+}
+.navbar-area-with-black-color .others-options .option-item:last-child {
+    margin-left: 0;
+}
+.navbar-area-with-black-color .others-options .option-item .icon-btn span {
+    left: -5px;
+    right: auto;
+}
+.cryptocurrency-banner-shape-1 {
+    right: 2%;
+    left: auto;
+    transform: translateX(-2%);
+}
+.cryptocurrency-banner-shape-2 {
+    right: 35%;
+    left: auto;
+    transform: translateX(-35%);
+}
+.cryptocurrency-banner-shape-3 {
+    right: 15%;
+    left: auto;
+    transform: translateX(-15%);
+}
+.cryptocurrency-banner-shape-4 {
+    left: 30%;
+    right: auto;
+    transform: translateX(-30%);
+}
+.trade-over-table table tbody tr td .title {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.investing-content {
+    padding-right: 105px;
+    padding-left: 0;
+    margin-left: 0;
+}
+.investing-content .icon {
+    right: 0;
+    left: auto;
+}
+.rates-wrap-content {
+    padding-right: 35px;
+    padding-left: 0;
+}
+.rates-wrap-content .list li {
+    padding-right: 32px;
+    padding-left: 0;
+}
+.rates-wrap-content .list li img {
+    right: 0;
+    left: auto;
+}
+.mobile-app-content .app-list li {
+    margin-left: 10px;
+    margin-right: 0;
+}
+.mobile-app-content .app-list li:last-child {
+    margin-left: 0;
+}
+.cyber-security-banner-content .banner-btn .default-btn.bg-76BAAF {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.cyber-security-shape-1 {
+    right: 25%;
+    left: auto;
+    transform: translateX(-25%);
+}
+.cyber-security-shape-2 {
+    right: 2%;
+    left: auto;
+    transform: translateX(-2%);
+}
+.cyber-security-shape-3 {
+    right: 35%;
+    left: auto;
+    transform: translateX(-35%);
+}
+.cs-about-content {
+    padding-right: 20px;
+    padding-left: 0;
+}
+.premium-security-content .skill-bar .progress-number-mark {
+    transform: translateX(75%);
+}
+.premium-security-image {
+    padding-right: 20px;
+    padding-left: 0;
+}
+.cs-pricing-card .pricing-list li {
+    padding-right: 32px;
+    padding-left: 0;
+}
+.cs-pricing-card .pricing-list li img {
+    right: 0;
+    left: auto;
+}
+.cs-funfacts-card {
+    padding-right: 105px;
+    padding-left: 0;
+}
+.cs-funfacts-card .icon {
+    right: 0;
+    left: auto;
+}
+.cs-reviews-item {
+    padding-right: 100px;
+    padding-left: 0;
+}
+.cs-reviews-shape1 {
+    right: 5%;
+    left: auto;
+    transform: translateX(-5%);
+}
+.cs-reviews-shape2 {
+    right: 46.5%;
+    left: auto;
+    transform: translateX(46.5%);
+}
+.cs-reviews-slides.owl-theme .owl-nav {
+    direction: ltr;
+}
+.cs-reviews-single-card .client-info .title {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.digital-solutions-banner-content {
+    padding-left: 20px;
+    padding-right: 0;
+}
+
+.ms-auto {
+    margin-right: auto!important;
+    margin-left: 0 !important; 
+}
+
+.features-wrap-content {
+    padding-left: 55px;
+    padding-right: 0;
+}
+
+.mobile-app-content {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.cs-about-image {
+    margin-right: -155px;
+    margin-left: 0;
+}
+
+.premium-security-image {
+    margin-left: -150px;
+    margin-right: 0;
+}
+
+.cs-reviews-slides.owl-theme .owl-dots {
+    direction: ltr;
+}
+
+/* End "Digital Solutions", "Cryptocurrency", "Social Media Marketing" & "Cyber Security" "RTL CSS" */
+
+
+/** Responsive Area
+==============================**/
+@media only screen and (max-width: 767px) { 
+    .navbar-light .navbar-toggler {
+        left: 20px;
+        right: auto;
+    }
+    .navbar-nav {
+        text-align: right;
+    }
+    .navbar-expand-lg .navbar-collapse {
+        float: unset;
+    }
+    .navbar-light .navbar-nav .nav-link {
+        text-align: left;
+    }
+    .about-text {
+        padding-right: 0;
+    }
+    .fun-fact {
+        padding-right: 45px;
+    }
+    .navbar>.container, .navbar>.container-fluid, .navbar>.container-lg, .navbar>.container-md, .navbar>.container-sm, .navbar>.container-xl, .navbar>.container-xxl {
+        padding-left: 0;
+    }
+    .dropdown-toggle::after {
+        margin-right: .255em;
+        margin-left: 0;
+    }
+
+
+    /* Start "Digital Solutions", "Cryptocurrency", "Social Media Marketing" & "Cyber Security" "RTL CSS" */
+
+    .navbar-light .navbar-nav .nav-link {
+        text-align: right !important;
+    }
+    .ds-about-content {
+        padding-right: 0;
+    }
+    .features-wrap-content .features-inner-card .content {
+        padding-right: 65px;
+    }
+    .features-wrap-image {
+        padding-right: 0;
+    }
+    .overview-wrap-inner-content .overview-card .content {
+        padding-left: 0;
+    }
+    .footer-wrap-area .single-footer-widget.ps-5 {
+        padding-right: 0 !important;
+    }
+
+    .social-media-marketing-banner-form {
+        margin: 30px auto 0 0;
+    }
+    .agency-wrap-content {
+        padding-right: 0;
+    }
+    .agency-wrap-content .list li.left {
+        right: 0;
+    }
+    .creative-solutions-content {
+        padding-left: 0;
+    }
+    .creative-solutions-content .creative-list-tabs .tab-content .tab-pane .creative-inner-card .content {
+        padding-right: 65px;
+    }
+    .strategies-content-card {
+        margin-right: 0;
+    }
+    .strategies-content-card .content {
+        padding-right: 65px;
+    }
+
+    .cryptocurrency-banner-image.ps-5 {
+        padding-right: 0 !important;
+    }
+
+    .trade-over-table table thead tr th {
+        padding: 0 0 0 100px;
+    }
+
+    .trade-over-table table tbody tr td {
+        padding: 30px 0 30px 100px;
+    }
+
+    .investing-content {
+        padding-right: 0;
+        margin-right: 0;
+    }
+
+    .rates-wrap-content {
+        padding-right: 0;
+    }
+
+    .cyber-security-banner-content .banner-btn .default-btn {
+        padding: 10px 15px;
+    }
+    .cs-about-content {
+        padding-right: 0;
+    }
+    .premium-security-image {
+        padding-right: 0;
+    }
+    .cs-funfacts-card {
+        padding-right: 80px;
+    }
+    .cs-reviews-item {
+        padding-right: 0;
+    }
+
+    .features-wrap-content {
+        padding-left: 0;
+    }
+    .features-wrap-content .features-inner-card .content {
+        padding-right: 0;
+    }
+    .creative-solutions-content .creative-list-tabs .tab-content .tab-pane .creative-inner-card .content {
+        padding-right: 0;
+    }
+    .strategies-content-card .content {
+        padding-right: 0;
+    }
+
+    .cs-about-image {
+        margin-right: 0;
+    }
+    .premium-security-image {
+        margin-left: 0;
+    }
+
+    /* End "Digital Solutions", "Cryptocurrency", "Social Media Marketing" & "Cyber Security" "RTL CSS" */
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+
+}
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+    .navbar-light .navbar-toggler {
+        left: 20px;
+        right: auto;
+    }
+    .navbar-nav {
+        text-align: right;
+    }
+    .navbar-expand-lg .navbar-collapse {
+        float: unset;
+    }
+    .navbar-light .navbar-nav .nav-link {
+        text-align: left;
+    }
+    .about-text {
+        padding-right: 0;
+    }
+    .fun-fact {
+        padding-right: 45px;
+    }
+    .navbar>.container, .navbar>.container-fluid, .navbar>.container-lg, .navbar>.container-md, .navbar>.container-sm, .navbar>.container-xl, .navbar>.container-xxl {
+        padding-left: 0;
+    }
+    .dropdown-toggle::after {
+        margin-right: .255em;
+        margin-left: 0;
+    }
+
+
+    /* Start "Digital Solutions", "Cryptocurrency", "Social Media Marketing" & "Cyber Security" "RTL CSS" */
+
+    .navbar-light .navbar-nav .nav-link {
+        text-align: right !important;
+    }
+    .ds-about-content {
+        padding-right: 0;
+    }
+    .features-wrap-image {
+        padding-right: 0;
+    }
+    .footer-wrap-area .single-footer-widget.ps-5 {
+        padding-right: 0 !important;
+    }
+
+    .social-media-marketing-banner-form {
+        margin: 35px auto 0 0;
+    }
+    .agency-wrap-content {
+        padding-right: 0;
+    }
+    .creative-solutions-content {
+        padding-left: 0;
+    }
+    .strategies-content-card {
+        margin-right: 0;
+    }
+
+    .cryptocurrency-banner-image.ps-5 {
+        padding-right: 0 !important;
+    }
+
+    .trade-over-table table thead tr th {
+        padding: 0 0 0 100px;
+    }
+
+    .trade-over-table table tbody tr td {
+        padding: 30px 0 30px 100px;
+    }
+
+    .investing-content {
+        padding-right: 75px;
+        margin-right: 0;
+    }
+
+    .rates-wrap-content {
+        padding-right: 0;
+    }
+
+    .cs-about-content {
+        padding-right: 0;
+    }
+
+    .premium-security-image {
+        padding-right: 0;
+    }
+
+    .cs-funfacts-card {
+        padding-right: 80px;
+    }
+
+    .cs-reviews-item {
+        padding-right: 0;
+    }
+
+    .cs-about-image {
+        margin-right: 0;
+    }
+    .premium-security-image {
+        margin-left: 0;
+    }
+
+    /* End "Digital Solutions", "Cryptocurrency", "Social Media Marketing" & "Cyber Security" "RTL CSS" */
+}
+
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+    .hero-image {
+        left: -170px;
+    }   
+    
+    /* Start "Digital Solutions", "Cryptocurrency", "Social Media Marketing" & "Cyber Security" "RTL CSS" */
+
+    .digital-solutions-banner-content {
+        padding-right: 0;
+    }
+
+    .navbar-area-with-white-color .others-options .option-item {
+        margin-left: 20px;
+    }
+    .navbar-area-with-white-color .others-options {
+        margin-right: 0;
+    }
+
+    .creative-solutions-content {
+        padding-left: 0;
+    }
+
+    .strategies-content-card {
+        margin-right: 0;
+    }
+
+    .investing-content {
+        padding-right: 75px;
+        margin-right: 0;
+    }
+
+    .cs-reviews-item {
+        padding-right: 0;
+    }
+
+    .features-wrap-content {
+        padding-left: 0;
+    }
+
+    /* End "Digital Solutions", "Cryptocurrency", "Social Media Marketing" & "Cyber Security" "RTL CSS" */
+}
+
+@media only screen and (max-width: 991px) {
+    
+}
+
+@media only screen and (min-width: 1550px) {
+    .hero-image {
+        left: 0;
+        right: auto;
+    }
+    .rocket {
+        left: 45px;
+        right: auto;
+    }
+    .cryptocurrency-banner-area .container-fluid {
+        padding-right: 100px;
+        padding-left: 50px;
+    }
+    .cyber-security-banner-area .container-fluid {
+        padding-right: 100px;
+        padding-left: 50px;
+    }
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1400px) {
+    .hero-image {
+        left: 0;
+        bottom: 55px;
+        width: 550px;
+    }
+}
+
+
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+    .creative-solutions-content {
+        padding-left: 0;
+    }
+
+    .cs-reviews-item {
+        padding-right: 20px;
+    }
+}
